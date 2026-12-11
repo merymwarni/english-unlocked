@@ -119,15 +119,15 @@ function showSpeakingTab(tabId) {
 
 const speakingPrompts = [
 
-    "Bali is a beautiful place to visit.",
+    "I have one large suitcase.",
 
-    "I visited Kuta Beach with my family.",
+    "I would like an aisle seat, please.",
 
-    "Tanah Lot Temple is near the sea.",
+    "Could you help me, please?",
 
-    "Travelling helps us learn about different cultures.",
+    "Turn right after the shop.",
 
-    "I hope to visit Bali again someday."
+    "My flight is on time."
 
 ];
 
